@@ -2,27 +2,27 @@ import fs from "fs"
 import { get } from "http";
 // Promises
 
-// const promise = new Promise((resolve, reject) => {
-//     let success = true;
+const promise = new Promise((resolve, reject) => {
+    let success = true;
     
-//     if (success) {
-//         resolve("Data Received");
-//     } else{
-//         reject("Error Occured");
-//     }
+    if (success) {
+        resolve("Data Received");
+    } else{
+        reject("Error Occured");
+    }
 
-// });
+});
 
-// promise.then((result) => {
-//     console.log(result);
-// }).catch((error) => {
-//     console.log(error);
-// });
+promise.then((result) => {
+    console.log(result);
+}).catch((error) => {
+    console.log(error);
+});
 
-// let result = fetch("https://jsonplaceholder.typicode.com/users")
-// .then((response) => response)
-// .then((data) => console.log(data))
-// .catch((error) => console.log("Erroneous ",error))
+let result = fetch("https://jsonplaceholder.typicode.com/users")
+.then((response) => response)
+.then((data) => console.log(data))
+.catch((error) => console.log("Erroneous ",error))
 
 
 
