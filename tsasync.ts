@@ -181,6 +181,20 @@ const dogApi = async () => {
 }
 dogApi()
 
+//Question 10
+const getAdvice = ():Promise<string|void> => {
+    return fetch("https://api.adviceslip.com/advice")
+    .then(response => response.json())
+    .then(data => {
+        const advice: string = data.slip.advice:
+        return `Advice: ${advice}`;
+    }).catch((error) => {
+        console.log(error)
+    } )
+}
+
+console.log(getAdvice())
+
 
 
 

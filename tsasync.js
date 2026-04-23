@@ -117,3 +117,15 @@ const dogApi = async () => {
     }
 };
 dogApi();
+//Question 10
+const getAdvice = () => {
+    return fetch("https://api.adviceslip.com/advice")
+        .then(response => response.json())
+        .then(data => {
+        const advice = data.slip.advice;
+        return `Advice: ${advice}`;
+    }).catch((error) => {
+        console.log(error);
+    });
+};
+console.log(getAdvice());
